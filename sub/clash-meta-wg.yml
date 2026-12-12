@@ -1,5 +1,5 @@
 # Generated configs for clash-meta with WireGuard proxies that have amnesia values.
-# Time is: 2026-12-12T01:01:38.082286
+# Time is: 2026-12-12T23:35:17.082942
 
 mixed-port: 7890
 ipv6: true
@@ -78,32 +78,32 @@ proxies:
 - name: SW-DIALER-01
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 8.39.125.188
-  port: 854
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 162.159.192.153
+  port: 5956
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-01
 - name: IR-ENTRY-01
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.47.69.178
-  port: 2408
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 8.35.211.15
+  port: 1180
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -113,32 +113,32 @@ proxies:
 - name: SW-DIALER-02
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 162.159.192.88
-  port: 1010
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 8.39.204.9
+  port: 878
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-02
 - name: IR-ENTRY-02
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.39.125.10
-  port: 1843
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 188.114.98.92
+  port: 7156
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -148,32 +148,32 @@ proxies:
 - name: SW-DIALER-03
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 188.114.97.64
-  port: 988
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 162.159.192.161
+  port: 987
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-03
 - name: IR-ENTRY-03
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.39.204.50
-  port: 8319
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 188.114.98.53
+  port: 891
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -183,32 +183,32 @@ proxies:
 - name: SW-DIALER-04
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 188.114.98.137
-  port: 5956
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 8.39.125.202
+  port: 903
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-04
 - name: IR-ENTRY-04
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.47.69.2
-  port: 8886
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 188.114.97.30
+  port: 1843
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -218,32 +218,32 @@ proxies:
 - name: SW-DIALER-05
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 188.114.97.214
-  port: 891
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 8.39.214.34
+  port: 955
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-05
 - name: IR-ENTRY-05
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.47.69.189
-  port: 1002
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 8.34.146.144
+  port: 894
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -253,32 +253,32 @@ proxies:
 - name: SW-DIALER-06
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 8.34.146.143
-  port: 7559
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 8.47.69.175
+  port: 943
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-06
 - name: IR-ENTRY-06
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 8.47.69.243
-  port: 4233
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 188.114.97.163
+  port: 939
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -288,32 +288,32 @@ proxies:
 - name: SW-DIALER-07
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 2606:4700:d1::c5db:cc0c:589f:24bc
-  port: 1701
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 2606:4700:d1::ad3a:2ee9:d2ca:903d
+  port: 968
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-07
 - name: IR-ENTRY-07
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 2606:4700:d1::032d:e1a0:7337:cffc
-  port: 5956
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 2606:4700:d0::314a:e706:92e6:ba94
+  port: 859
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -323,32 +323,32 @@ proxies:
 - name: SW-DIALER-08
   type: wireguard
   ip: 172.16.0.3/32
-  ipv6: 2606:4700:110:86fb:5e9f:9f93:aaad:1279/128
+  ipv6: 2606:4700:110:89a1:b067:24e6:af7:2054/128
   ip-version: dual
-  private-key: 8Elik7Gp8I8P2W0Vi4nB0LMRfbZ32QWH3Wh5bGlnjXM=
-  server: 2606:4700:d0::a34d:4b78:cb24:58a5
-  port: 7559
+  private-key: wOYEANbQQcpWUmdaGehP6B7/0G7Y0AGd1mLh2HcjdnI=
+  server: 2606:4700:d1::416e:df83:ee10:1ee8
+  port: 943
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: 5DFG
+  reserved: nsiy
   udp: true
   mtu: 1280
   dialer-proxy: IR-ENTRY-08
 - name: IR-ENTRY-08
   type: wireguard
   ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8d65:50dd:509f:5c1f:8b17/128
+  ipv6: 2606:4700:110:8350:2ecb:d715:a306:b952/128
   ip-version: dual
-  private-key: OD2kDFc8zuhWBrWFMgNykdKN1BQ3h6G4I4IyjUltEkQ=
-  server: 2606:4700:d0::ec45:0858:df9c:85d9
-  port: 942
+  private-key: EAUrHvV91EigXzaRGK9qnrettO2Nfz+qCYbdYnhsREM=
+  server: 2606:4700:d0::c16e:f210:9aef:ef7b
+  port: 908
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
   - 0.0.0.0/0
   - ::/0
-  reserved: Hipq
+  reserved: MW1e
   udp: true
   mtu: 1280
   amnezia-wg-option:
